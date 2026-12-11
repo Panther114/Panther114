@@ -10,16 +10,7 @@
 
 ---
 
-## About Me
-
-```text
-Student      11th Grade @ SHSID, Shanghai
-Focus        AI Agents · Full-Stack Development · Web Scraping
-Languages    Python · TypeScript · JavaScript
-Currently    Doing Stuff
-```
-
-## Featured Projects
+## My Projects
 
 | Project                                                               | Description                                             | Stack                  |     Status     |
 | :-------------------------------------------------------------------- | :------------------------------------------------------ | :--------------------- | :------------: |
@@ -33,13 +24,11 @@ Currently    Doing Stuff
 | **[Whiteboard](https://github.com/Panther114/WhiteBoard-Downloader)** | CLI school portal scraper                               | `TypeScript`           |   ✅ Finished   |
 | **[Gonopoly](https://gono.up.railway.app)**                           | Customizable Richup.io-inspired game with full gameplay | `Node.js`              | 🟡 Medium–High |
 | **[PA](https://shsidpa.top)**                                         | SHSID community website                                 | `Node.js` `HTML`       |     🟢 High    |
-| **[RepoRadar](https://github.com/Panther114/RepoRadar)**              | GitHub repository search project                        | `Node.js` `TypeScript` |   ⚫ Aborted   |
 
 <div align="center">
 
 <br>
 
-> *"If we don't build it, they can't come."*
-> **— Jensen Huang**
+> *"飞萤扑火，向死而生。"*
 
 </div>
