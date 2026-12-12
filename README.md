@@ -15,7 +15,7 @@
 | Project                                                               | Description                                             | Stack                  |     Completion     |
 | :-------------------------------------------------------------------- | :------------------------------------------------------ | :--------------------- | :------------: |
 | **[Weport](https://github.com/Panther114/Weport)**                    | WeChat history exporter & analyzer                      | `Node.js` `Electron`   | 🚧 In Progress |
-| **[Evernight](https://panther114.github.io/Evernight)**               | Autonomous Agent Harness with BB + Weport connectors    | `Typescript` `Electron`| 🚧 In Progress |
+| **[Evernight](https://panther114.github.io/evernight)**               | Autonomous Agent Harness with BB + Weport connectors    | `Typescript` `Electron`| 🚧 In Progress |
 | **[Blackbox](https://github.com/Panther114/Blackbox)**                | BlackboarddChina Downloader & Agent Skill               | `Typescript` `Electron`| 🟢 Very High |
 | **[Draw Battle](https://drawbattle.up.railway.app)**                  | Draw Battle!                                            | `Node.js` `TypeScript` |  🟢  High  |
 | **[Tomahawk](https://tomahawk.up.railway.app)**                       | Modern sandbox military simulator                       | `Node.js` `TypeScript` |  🟢 Very High  |
